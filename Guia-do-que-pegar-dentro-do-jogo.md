@@ -66,10 +66,13 @@ Metodo Member Burguês: Crag & Bamboozle, pegue a quest Diamond Exchange, você 
 ## Classes
 Abaixo estão reunidas algumas classes indispensáveis no jogo. Atualmente, todas elas serão úteis para você em algum momento do jogo.
 ### Free
-- Scarlet Sorceress
-- ArchPaladin
-- ShadowScythe General
-- Lord of Order
-- StoneCrusher
+Classe | Dificuldade de Obtenção | Descrição
+------------ | ------------- | -------------
+Scarlet Sorceress | Fácil | Essa classe é indispensável para jogadores cujo nível é inferior a 50. Será ótima para farm e para solo até chegar no nível 50.
+ArchPaladin | Médio | Essa classe é ótima para suporte e para solo. Reduz o dano do adversário, aumenta o dos aliados e possui uma forte cura.
+ShadowScythe General | Médio | Essa classe é excelente para farm em salas com mais de 5 monstros além de ter um bom desempenho no PvP 8x8. 
+Lord of Order | Médio | Essa classe ocupa o posto de suporte mais eficiente do jogo. Aumenta os stats dos aliados e, além de curar, também transforma o dano do inimigo em cura.
+StoneCrusher | Médio | Essa classe é a segunda melhor suporte do jogo. Aumenta a velocidade de ataque dos aliados
+
 - Blaze Binder
 - 
