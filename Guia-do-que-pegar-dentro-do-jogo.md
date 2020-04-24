@@ -25,6 +25,42 @@ Nível | Local | Descrição
 75 a 100 | /mapa | como pegar o EXP
 
 ## Gold
+Farm de gold, guia definitivo feito pelo Samz dos melhores locais free e member.
+
+### Free: 
+Battlegrounde, pegue as quest Level 46-60 e 61-75. Vá para a primeira sala e fique matando os 2 monstros.
+Living Ice: Elemental.
+Ice Lord: Undead.
+Sabendo a raça dos monstros você consegue otimizar esse farm, boost itens para usar nessa sala.
+Weapon: Nsod/Abezeth/ArchfiendSpear/HollowBornOblivionBlade.
+Helm: Helm of Awe/Luminscent Locks/ Luminscent Hair.
+Cape: FableForest elements cape.
+Classe: Legion Revenant/BlazeBinder/VampireLord.
+
+### Member
+Honorhall, pegue as quest Level 61-75 e Hall of Honors. Vá para a primeira sala e fique matnado os 2 monstros.
+Ice Demon: Elemental.
+Steel Hoof: Ainda não sei a raça, atualizarei em breve.
+Boost itens para otimizar o farm nessa sala.
+Weapon: Nsod/Abezeth/ArchfiendSpear/HollowBornOblivionBlade.
+Helm: Helm of Awe/Luminscent Locks/ Luminscent Hair.
+Cape: FableForest elements Cape.
+Classe: Legion Revenant/BlazeBinder/VampireLord
+Quantidade de gold de cada quest:
+Level 46-60: 7k podendo aumentar com boost.
+Level 61-75: 10k podendo aumentar com boost.
+Hall of Honors: 20k podendo aumentar com boost.
+Boost de cada item citado:
+Nsod: 51% dano em todos.
+Abezeth/ArchfiendSpear/HollowBornOblivionBlade: 30% dano em todos.
+Helm of Awe/Luminscent Locks/ Luminscent Hair: 25% CP, Gold, Xp, Rep.
+FableForest Elements Cape: 15% Dano em Elementais.
+Não conheço nenhum Pet/Armor/Helm non rare com Boost de Dano em Undead, caso conheçam me falem que atualizo o guia.
+Recomendações extra:
+Bugue a room.
+Ative gold boost.
+Com amigos o farm é mais rapido.
+Metodo Member Burguês: Crag & Bamboozle, pegue a quest Diamond Exchange, você precisará de 15 Diamond of Nulgath e a Nulgath Rune 9 que dropa dos Makai em /Nulgath ou /Tercessuinotlim, pegue 3 Uni 13. equipe qualquer Betrayal Blade pet e pegue a quest The Leery Contract, vá para /evilwardage e mate o Undead Legend, complete a quest. Você vai precisar de 270 Diamond of Nulgath para pegar 4kk caso esteja com Boost de 20/60 Min e um item 25% Gold boost. Creditos: Henrique Vianna
 
 
 ## Classes
