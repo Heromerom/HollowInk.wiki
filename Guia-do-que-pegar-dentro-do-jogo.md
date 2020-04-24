@@ -1,8 +1,13 @@
 ![image](https://user-images.githubusercontent.com/49551386/79494029-b431c900-7ff8-11ea-9de3-2c8bf7e85a4d.png)
-<p align="center">Todas as informações aqui foram reunidas pelo <b>Pen</b> e contribuidores.</p>
+<p align="center">Todas as informações aqui foram reunidas pelo <b>Vero</b>, <b>Pen</b> e contribuidores.</p>
+
+## Sugestões para Iniciantes
+- Obtenha a Blood Sorceress matando a Scarletta em /TowerofMirrors. Essa classe servirá para auxiliar nos teus farms.
+- Após o nível 50, recomendamos que obtenha a Chaos Slayer em /CrownsReach.
+- Recomendamos que obtenha a Arcane Blade of Glory ou a Cape of Awe. Ambos os itens dão bonificações: a Arcane Blade of Glory requer level maior que 30 e dá 20% EXP extra, enquanto a Cape of Awe requer level maior que 55 e dá 25% REP, EXP, GOLD e Class Point EXTRA.
 
 ## Experiência
-Abaixo, você pode conferir o melhor local para upar de acordo com o nível de vocês.
+Abaixo, você pode conferir o melhor local para upar de acordo com o nível de vocês. Recomendamos que farme em grupo para obter níveis mais altos em um curto período te tempo.
 
 Nível | Local | Descrição
 ------------ | ------------- | -------------
