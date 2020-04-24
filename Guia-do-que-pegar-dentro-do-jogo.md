@@ -27,29 +27,29 @@ Nível | Local | Descrição
 ## Gold
 Farm de gold, guia definitivo feito pelo Samz dos melhores locais free e member.
 
-### Free: 
-Battlegrounde, pegue as quest Level 46-60 e 61-75. Vá para a primeira sala e fique matando os 2 monstros.
-Living Ice: Elemental.
-Ice Lord: Undead.
+### Free 
+- Battlegrounde, pegue as quests Level 46-60 e 61-75. Vá para a primeira sala e fique matando os 2 monstros: Living Ice e Ice Lord.
+
 Sabendo a raça dos monstros você consegue otimizar esse farm, boost itens para usar nessa sala.
-Weapon: Nsod/Abezeth/ArchfiendSpear/HollowBornOblivionBlade.
-Helm: Helm of Awe/Luminscent Locks/ Luminscent Hair.
-Cape: FableForest elements cape.
-Classe: Legion Revenant/BlazeBinder/VampireLord.
+- Weapon: Nsod/Abezeth/ArchfiendSpear/HollowBornOblivionBlade.
+- Helm: Helm of Awe/Luminscent Locks/ Luminscent Hair.
+- Cape: FableForest elements cape.
+- Classe: Legion Revenant/BlazeBinder/VampireLord.
 
 ### Member
-Honorhall, pegue as quest Level 61-75 e Hall of Honors. Vá para a primeira sala e fique matnado os 2 monstros.
-Ice Demon: Elemental.
-Steel Hoof: Ainda não sei a raça, atualizarei em breve.
+- Honorhall, pegue as quest Level 61-75 e Hall of Honors. Vá para a primeira sala e fique matando os 2 monstros: Ice Demon e Steel Hoof.
+
 Boost itens para otimizar o farm nessa sala.
-Weapon: Nsod/Abezeth/ArchfiendSpear/HollowBornOblivionBlade.
-Helm: Helm of Awe/Luminscent Locks/ Luminscent Hair.
-Cape: FableForest elements Cape.
-Classe: Legion Revenant/BlazeBinder/VampireLord
+- Weapon: Nsod/Abezeth/ArchfiendSpear/HollowBornOblivionBlade.
+- Helm: Helm of Awe/Luminscent Locks/ Luminscent Hair.
+- Cape: FableForest elements Cape.
+- Classe: Legion Revenant/BlazeBinder/VampireLord
+
 Quantidade de gold de cada quest:
 Level 46-60: 7k podendo aumentar com boost.
 Level 61-75: 10k podendo aumentar com boost.
 Hall of Honors: 20k podendo aumentar com boost.
+
 Boost de cada item citado:
 Nsod: 51% dano em todos.
 Abezeth/ArchfiendSpear/HollowBornOblivionBlade: 30% dano em todos.
