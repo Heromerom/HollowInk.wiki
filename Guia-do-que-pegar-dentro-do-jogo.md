@@ -64,4 +64,12 @@ Metodo Member Burguês: Crag & Bamboozle, pegue a quest Diamond Exchange, você 
 
 
 ## Classes
-
+Abaixo estão reunidas algumas classes indispensáveis no jogo. Atualmente, todas elas serão úteis para você em algum momento do jogo.
+### Free
+- Scarlet Sorceress
+- ArchPaladin
+- ShadowScythe General
+- Lord of Order
+- StoneCrusher
+- Blaze Binder
+- 
