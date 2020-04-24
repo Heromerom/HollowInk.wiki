@@ -1,0 +1,1 @@
+Seja bem-vindo a nossa página de guias da HollowInk!
